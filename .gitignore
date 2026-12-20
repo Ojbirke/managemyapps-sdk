@@ -1,0 +1,9 @@
+.build/
+.swiftpm/
+node_modules/
+android/build/
+android/.gradle/
+android/local.properties
+flutter/.dart_tool/
+flutter/build/
+flutter/pubspec.lock

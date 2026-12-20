@@ -1,0 +1,8 @@
+# JitPack builds the Android SDK from a tag: com.github.Ojbirke:managemyapps-sdk:<tag>
+jdk:
+  - openjdk17
+before_install:
+  - wget -q https://services.gradle.org/distributions/gradle-8.10.2-bin.zip
+  - unzip -q gradle-8.10.2-bin.zip
+install:
+  - ./gradle-8.10.2/bin/gradle -p android publishToMavenLocal -x test --no-daemon

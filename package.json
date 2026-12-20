@@ -1,0 +1,22 @@
+{
+  "name": "@managemyapps/react-native",
+  "version": "0.1.0",
+  "description": "ManageMyApps SDK for React Native: active users, screens, events and crashes. No IP addresses or persistent ids are stored.",
+  "license": "MIT",
+  "repository": "github:Ojbirke/managemyapps-sdk",
+  "main": "./react-native/src/index.ts",
+  "react-native": "./react-native/src/index.ts",
+  "types": "./react-native/src/index.ts",
+  "files": [
+    "react-native/src",
+    "!react-native/src/*.test.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "peerDependencies": {
+    "react-native": ">=0.72"
+  },
+  "devDependencies": {
+    "vitest": "^5.1.2"
+  }
+}
